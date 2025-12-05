@@ -1,0 +1,33 @@
+# Source files
+lib/
+test/
+*.ts
+!*.d.ts
+
+# Config files
+tsconfig.json
+jest.config.js
+.eslintrc
+.prettierrc
+.prettierignore
+commitlint.config.cjs
+
+# Git and CI
+.git/
+.github/
+.husky/
+.gitignore
+
+# CDK specific (not needed for library consumers)
+cdk.json
+cdk.out/
+bin/
+
+# IDE
+.vscode/
+.idea/
+
+# Misc
+*.log
+node_modules/
+.DS_Store

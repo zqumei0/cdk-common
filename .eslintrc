@@ -1,0 +1,26 @@
+{
+  "root": true,
+  "parser": "@typescript-eslint/parser",
+  "parserOptions": {
+    "project": ["./tsconfig.eslint.json"]
+  },
+  "env": { jest: true },
+  "plugins": [
+    "@typescript-eslint",
+    "import"
+  ],
+  "extends": [
+    "airbnb",
+    "airbnb-typescript/base",
+    "eslint:recommended",
+    "eslint-config-prettier",
+    "prettier"
+  ],
+  "ignorePatterns": ["dist", "node_modules", "cdk.out", "*.js"],
+  "rules": {
+    "max-len": [1, 140, 2],
+    "import/prefer-default-export": "off",
+    "no-new": 0,
+    "object-curly-newline": 0
+  }
+}
